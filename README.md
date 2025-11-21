@@ -6,20 +6,46 @@ It supports reading JSON-based input files and recovering the secret from any va
 
 ---
 
-# ✨ Features
+#🧠 Project Overview
 
-✔ Decode numbers from any base
+The goal of Midas System is to provide a complete backend workflow that includes:
 
-✔ Perform Lagrange interpolation using BigInt
+Kafka-based asynchronous communication
 
-✔ Supports dynamic input from JSON files
+Transaction evaluation and persistence via JPA
 
-✔ Handles large numbers (up to crypto-scale)
+Interaction with an external incentive API
 
-✔ CLI support (run with custom files)
+Real-time balance retrieval
 
-✔ Includes ready-made testcase1.json and testcase2.json
+Step-by-step implementation guided by test cases (Tasks 1–5)
+
+It serves as a perfect learning project for anyone exploring Spring Boot, microservices, distributed event flow, and backend engineering concepts.
 
 
 ---
+
+# 🚀 Key Capabilities
+
+## 📩 Kafka Message Consumer
+
+Consumes transaction events from Kafka topics, deserializes the payload, and hands it off to the business layer.
+
+##🧾 Transaction Checks
+
+Ensures a transaction is valid by confirming:
+
+Sender and receiver exist
+
+The sender has adequate balance
+
+Values follow the required constraints
+
+## 💽 H2 Database Persistence
+
+Users, incentives, and processed transactions are stored using Spring Data JPA, enabling fast in-memory testing.
+
+## 🔗 Incentive API Communication
+
+Makes an HTTP POST call to an external incentive service and credits the incentive to the receiver.
 
