@@ -9,11 +9,17 @@ It supports reading JSON-based input files and recovering the secret from any va
 # ✨ Features
 
 ✔ Decode numbers from any base
+
 ✔ Perform Lagrange interpolation using BigInt
+
 ✔ Supports dynamic input from JSON files
+
 ✔ Handles large numbers (up to crypto-scale)
+
 ✔ CLI support (run with custom files)
+
 ✔ Includes ready-made testcase1.json and testcase2.json
+
 
 ---
 
